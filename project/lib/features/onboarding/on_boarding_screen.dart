@@ -17,6 +17,7 @@ class OnBoardingScreen extends StatelessWidget {
             padding: EdgeInsets.symmetric(horizontal: 30.w, vertical: 30.h),
             child: Column(
               children: [
+                
                 const DocLogoAndNamed(),
                 SizedBox(height: 30.h),
                 const DoctorImageAndText(),
